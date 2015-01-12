@@ -118,8 +118,8 @@ Stanford dragon
       "rotateAngle" : 0,
       "rotateAxis" : "1 0 0",
       "objects" : [
-      "smallSphere", "bigSphere", "bottom", "top", "back", "left", "right",
-      "lightSource", "dragon"
+        "smallSphere", "bigSphere", "bottom", "top", "back", "left", "right",
+        "lightSource", "dragon"
       ],
       "width" : 512,
       "height" : 384,
@@ -148,10 +148,6 @@ Spheres
     }
   },
   "materials" : {
-    "green" : {
-      "type" : "lambert",
-      "albedo" : "0.5 1.0 0.5"
-    },
     "ground" : {
       "type" : "lambert",
       "albedo" : "0.4 0.3 0.2"
@@ -272,9 +268,9 @@ Spheres
       "rotateAngle" :  -0.26180,
       "rotateAxis" : "1 0 0",
       "objects" : [
-      "worldSphereInv", "bottom", "lightSource", "sphere1", "sphere2",
-      "sphere3", "sphere4", "sphere5", "sphere6", "sphere7", "sphere8",
-      "sphere9", "sphere10"
+        "worldSphereInv", "bottom", "lightSource", "sphere1", "sphere2",
+        "sphere3", "sphere4", "sphere5", "sphere6", "sphere7", "sphere8",
+        "sphere9", "sphere10"
       ],
       "width" : 512,
       "height" : 384,
