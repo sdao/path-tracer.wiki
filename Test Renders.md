@@ -1,6 +1,6 @@
 Stanford dragon
 ---------------
-![Cornell box with Stanford dragon (400 iterations)](pathtracer_dragon_800iters_1hr.png)
+![Cornell box with Stanford dragon (400 iterations)](pathtracer_dragon_800iters_30min.png)
 
 ```json
 {
@@ -131,7 +131,7 @@ Stanford dragon
 
 Spheres
 -------
-![Spheres with depth of field, aperture f/8 (400 iterations)](pathtracer_spheres_800iters_30min.png)
+![Spheres with depth of field, aperture f/8 (400 iterations)](pathtracer_spheres_800iters_20min.png)
 
 ```json
 {
